@@ -1,0 +1,9 @@
+# Sponsor button for every repository of the organization that has no FUNDING.yml of its own.
+# Works only when the .github repository is public.
+ko_fi: akuhak
+github: [AKuHAK]
+# liberapay: renavi             # if the account is created
+# patreon: akuhak               # if the account is created
+custom:
+  - https://www.youtube.com/@AKuHAK1
+  # - https://boosty.to/<name>  # second platform, when the account exists
